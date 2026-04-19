@@ -1,0 +1,21 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+    --color-primary: #0E55B9;
+    --color-primary-light: #EBF0FA;
+    --color-primary-dark: #0A3F8A;
+    --color-secondary: #FFAF6D;
+    --color-secondary-light: #FFF3E8;
+}
+
+[x-cloak] { display: none !important; }
+
+/* Base compacta */
+body { font-size: 14px; }

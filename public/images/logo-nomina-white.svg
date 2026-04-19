@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 44" width="220" height="44">
+  <!-- Grid icon - inverted for dark bg -->
+  <circle cx="22" cy="22" r="22" fill="#FFAF6D"/>
+  <rect x="9" y="9" width="11" height="11" rx="2" fill="#0E55B9"/>
+  <rect x="24" y="9" width="11" height="11" rx="2" fill="rgba(14,85,185,0.3)"/>
+  <rect x="9" y="24" width="11" height="11" rx="2" fill="rgba(14,85,185,0.3)"/>
+  <rect x="24" y="24" width="11" height="11" rx="2" fill="#0E55B9"/>
+  <!-- Text -->
+  <text x="54" y="24" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="600" fill="#FFFFFF">Nómina</text>
+  <rect x="54" y="30" width="30" height="3" rx="1.5" fill="#FFAF6D"/>
+  <text x="88" y="39" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="400" fill="rgba(255,255,255,0.7)" letter-spacing="0.5">gestión</text>
+</svg>
